@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;  /* Dark background */
+    color: #e0e0e0;  /* Light text color */
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #1f1f1f;  /* Darker navbar */
+    color: white;
+}
+
+.navbar .logo h1 {
+    font-size: 24px;
+    color: #fff;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-right: 20px;
+}
+
+.navbar .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar .search-box input {
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 5px;
+    background-color: #333;
+    color: white;
+}
+
+.navbar .search-box button {
+    background-color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Home Section */
+.home-section {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+}
+
+.home-section h2 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.home-section p {
+    margin: 10px 0;
+}
+
+.explore-btn {
+    padding: 10px 20px;
+    background-color: #0073b1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Feed Section */
+.feed {
+    width: 65%;
+}
+
+.post {
+    background-color: #1a1a1a;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.user-info img {
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.post-content {
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+.post-image {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-around;
+}
+
+.post-actions button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #0073b1;
+    font-size: 16px;
+}
+
+/* Sidebar Section */
+.sidebar {
+    width: 30%;
+}
+
+.profile-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.profile-card img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.profile-card h2 {
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.profile-card p {
+    color: grey;
+    margin-bottom: 10px;
+}
+
+
+.edit-profile-btn {
+    padding: 10px;
+    background-color: #0073b1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Trending Section */
+.trending-section {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.trending-section h3 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.trending-section ul {
+    list-style: none;
+}
+
+.trending-section ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #0073b1;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f1f1f;
+    color: white;
+    position: absolute;
+    width: 100%;
+    bottom: 10;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f1f1f;
+    padding: 10px 20px;
+}
+
+.navbar h1 {
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 5px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box button {
+    background-color: #0077b6;
+    border: none;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 0 5px 5px 0;
+}
+
+.section {
+    padding: 20px;
+    margin: 20px;
+}
+
+button {
+    background-color: #0077b6;
+    border: none;
+    color: #ffffff;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #005f86;
+}
